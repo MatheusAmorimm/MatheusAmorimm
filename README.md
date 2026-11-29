@@ -16,7 +16,7 @@
 
 I'm Matheus, from São Paulo, Brazil.
 
-- 🎂 I'm **22 years old**.
+- 🎂 I'm **23 years old**.
 - 🎓 **Graduated in Systems Analysis and Development** at **UNINOVE**.
 - 📊 Currently in the **4th semester of Data Science and Artificial Intelligence**.
 - 🧪 I build projects with **Python, SQL and Machine Learning** — from data cleaning to model evaluation.
@@ -31,7 +31,7 @@ I'm Matheus, from São Paulo, Brazil.
 
 | | |
 |---|---|
-| 💼 **Current role** | I work as an **Infrastructure and IT Projects Analyst** |
+| 💼 **Current role** | I work as an **Business Intelligence Intern** |
 | 🌎 **Exchange** | I did a Spanish exchange program in **Montevideo, Uruguay** |
 | 🐶 **Dog person** | I love dogs, all of them |
 | ⚡ **Fun fact** | I started with web development and fell in love with data along the way |
@@ -148,8 +148,7 @@ I'm Matheus, from São Paulo, Brazil.
 <h3 align="center">🎯 I want to learn</h3>
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="aws logo" />
-  <img width="12" />
+  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="r logo" />
